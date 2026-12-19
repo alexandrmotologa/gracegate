@@ -191,7 +191,7 @@ gracegate cockpit --port 8282
 ## 6. Directory Structure
 
 ```
-B:\workgit\gracegate\
+gracegate/
 ├── cmd/
 │   └── gracegate/
 │       └── main.go                  # Main entry point and CLI commands
